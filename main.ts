@@ -108,7 +108,6 @@ true
 man1.ay = 430
 Ready = true
 scene.cameraFollowSprite(man1)
-info.setLife(3)
 game.onUpdateInterval(2000, function () {
     if (true) {
         myEnemy = sprites.create(img`

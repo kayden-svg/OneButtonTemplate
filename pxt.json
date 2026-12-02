@@ -1,5 +1,5 @@
 {
-    "name": "OneButtonTemplate - Copy",
+    "name": "OneButtonTemplate - kayden",
     "description": "",
     "dependencies": {
         "device": "*"
@@ -16,7 +16,7 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "4.1.28",
+        "target": "4.1.32",
         "targetId": "arcade"
     },
     "supportedTargets": [
